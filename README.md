@@ -1,2 +1,3 @@
 Sistema de Registro de Asistencia de Trabajadores
 Modulo de registro de asistencia implementado.
+Version 0.1 - Estructura inicial
